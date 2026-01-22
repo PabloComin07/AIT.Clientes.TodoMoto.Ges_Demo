@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsVentas" targetNamespace="http://tempuri.org/dsVentas.xsd" xmlns:mstns="http://tempuri.org/dsVentas.xsd" xmlns="http://tempuri.org/dsVentas.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsVentas" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="dsVentas" msprop:Generator_DataSetName="dsVentas" msprop:EnableTableAdapterManager="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="ComprobanteVenta" msprop:Generator_UserTableName="ComprobanteVenta" msprop:Generator_RowDeletedName="ComprobanteVentaRowDeleted" msprop:Generator_RowChangedName="ComprobanteVentaRowChanged" msprop:Generator_RowClassName="ComprobanteVentaRow" msprop:Generator_RowChangingName="ComprobanteVentaRowChanging" msprop:Generator_RowEvArgName="ComprobanteVentaRowChangeEvent" msprop:Generator_RowEvHandlerName="ComprobanteVentaRowChangeEventHandler" msprop:Generator_TableClassName="ComprobanteVentaDataTable" msprop:Generator_TableVarName="tableComprobanteVenta" msprop:Generator_RowDeletingName="ComprobanteVentaRowDeleting" msprop:Generator_TablePropName="ComprobanteVenta">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idComp" msprop:Generator_UserColumnName="idComp" msprop:Generator_ColumnVarNameInTable="columnidComp" msprop:Generator_ColumnPropNameInRow="idComp" msprop:Generator_ColumnPropNameInTable="idCompColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="RazonSocial" msprop:Generator_UserColumnName="RazonSocial" msprop:Generator_ColumnVarNameInTable="columnRazonSocial" msprop:Generator_ColumnPropNameInRow="RazonSocial" msprop:Generator_ColumnPropNameInTable="RazonSocialColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Cuit" msprop:Generator_UserColumnName="Cuit" msprop:Generator_ColumnVarNameInTable="columnCuit" msprop:Generator_ColumnPropNameInRow="Cuit" msprop:Generator_ColumnPropNameInTable="CuitColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Direccion" msprop:Generator_UserColumnName="Direccion" msprop:Generator_ColumnVarNameInTable="columnDireccion" msprop:Generator_ColumnPropNameInRow="Direccion" msprop:Generator_ColumnPropNameInTable="DireccionColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Localidad" msprop:Generator_UserColumnName="Localidad" msprop:Generator_ColumnVarNameInTable="columnLocalidad" msprop:Generator_ColumnPropNameInRow="Localidad" msprop:Generator_ColumnPropNameInTable="LocalidadColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CategoriaFiscal" msprop:Generator_UserColumnName="CategoriaFiscal" msprop:Generator_ColumnVarNameInTable="columnCategoriaFiscal" msprop:Generator_ColumnPropNameInRow="CategoriaFiscal" msprop:Generator_ColumnPropNameInTable="CategoriaFiscalColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Fecha" msprop:Generator_UserColumnName="Fecha" msprop:Generator_ColumnVarNameInTable="columnFecha" msprop:Generator_ColumnPropNameInRow="Fecha" msprop:Generator_ColumnPropNameInTable="FechaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="FechaVto" msprop:Generator_UserColumnName="FechaVto" msprop:Generator_ColumnVarNameInTable="columnFechaVto" msprop:Generator_ColumnPropNameInRow="FechaVto" msprop:Generator_ColumnPropNameInTable="FechaVtoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Letra" msprop:Generator_UserColumnName="Letra" msprop:Generator_ColumnVarNameInTable="columnLetra" msprop:Generator_ColumnPropNameInRow="Letra" msprop:Generator_ColumnPropNameInTable="LetraColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PuntoVenta" msprop:Generator_UserColumnName="PuntoVenta" msprop:Generator_ColumnVarNameInTable="columnPuntoVenta" msprop:Generator_ColumnPropNameInRow="PuntoVenta" msprop:Generator_ColumnPropNameInTable="PuntoVentaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="NroComprobante" msprop:Generator_UserColumnName="NroComprobante" msprop:Generator_ColumnVarNameInTable="columnNroComprobante" msprop:Generator_ColumnPropNameInRow="NroComprobante" msprop:Generator_ColumnPropNameInTable="NroComprobanteColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalNeto" msprop:Generator_UserColumnName="TotalNeto" msprop:Generator_ColumnVarNameInTable="columnTotalNeto" msprop:Generator_ColumnPropNameInRow="TotalNeto" msprop:Generator_ColumnPropNameInTable="TotalNetoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalIVA" msprop:Generator_UserColumnName="TotalIVA" msprop:Generator_ColumnVarNameInTable="columnTotalIVA" msprop:Generator_ColumnPropNameInRow="TotalIVA" msprop:Generator_ColumnPropNameInTable="TotalIVAColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalOtrosImpuestos" msprop:Generator_UserColumnName="TotalOtrosImpuestos" msprop:Generator_ColumnVarNameInTable="columnTotalOtrosImpuestos" msprop:Generator_ColumnPropNameInRow="TotalOtrosImpuestos" msprop:Generator_ColumnPropNameInTable="TotalOtrosImpuestosColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Total" msprop:Generator_UserColumnName="Total" msprop:Generator_ColumnVarNameInTable="columnTotal" msprop:Generator_ColumnPropNameInRow="Total" msprop:Generator_ColumnPropNameInTable="TotalColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PorcentajeDto" msprop:Generator_UserColumnName="PorcentajeDto" msprop:Generator_ColumnVarNameInTable="columnPorcentajeDto" msprop:Generator_ColumnPropNameInRow="PorcentajeDto" msprop:Generator_ColumnPropNameInTable="PorcentajeDtoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="TotalDto" msprop:Generator_UserColumnName="TotalDto" msprop:Generator_ColumnVarNameInTable="columnTotalDto" msprop:Generator_ColumnPropNameInRow="TotalDto" msprop:Generator_ColumnPropNameInTable="TotalDtoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="CondVenta" msprop:Generator_UserColumnName="CondVenta" msprop:Generator_ColumnVarNameInTable="columnCondVenta" msprop:Generator_ColumnPropNameInRow="CondVenta" msprop:Generator_ColumnPropNameInTable="CondVentaColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="MontoTotalComoTexto" msprop:Generator_UserColumnName="MontoTotalComoTexto" msprop:Generator_ColumnVarNameInTable="columnMontoTotalComoTexto" msprop:Generator_ColumnPropNameInRow="MontoTotalComoTexto" msprop:Generator_ColumnPropNameInTable="MontoTotalComoTextoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="LogoEmpresa" msprop:Generator_UserColumnName="LogoEmpresa" msprop:Generator_ColumnPropNameInRow="LogoEmpresa" msprop:Generator_ColumnVarNameInTable="columnLogoEmpresa" msprop:Generator_ColumnPropNameInTable="LogoEmpresaColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DetalleComprobante" msprop:Generator_UserTableName="DetalleComprobante" msprop:Generator_RowDeletedName="DetalleComprobanteRowDeleted" msprop:Generator_RowChangedName="DetalleComprobanteRowChanged" msprop:Generator_RowClassName="DetalleComprobanteRow" msprop:Generator_RowChangingName="DetalleComprobanteRowChanging" msprop:Generator_RowEvArgName="DetalleComprobanteRowChangeEvent" msprop:Generator_RowEvHandlerName="DetalleComprobanteRowChangeEventHandler" msprop:Generator_TableClassName="DetalleComprobanteDataTable" msprop:Generator_TableVarName="tableDetalleComprobante" msprop:Generator_RowDeletingName="DetalleComprobanteRowDeleting" msprop:Generator_TablePropName="DetalleComprobante">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="idComp" msprop:Generator_UserColumnName="idComp" msprop:Generator_ColumnVarNameInTable="columnidComp" msprop:Generator_ColumnPropNameInRow="idComp" msprop:Generator_ColumnPropNameInTable="idCompColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Cantidad" msprop:Generator_UserColumnName="Cantidad" msprop:Generator_ColumnVarNameInTable="columnCantidad" msprop:Generator_ColumnPropNameInRow="Cantidad" msprop:Generator_ColumnPropNameInTable="CantidadColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="nroItem" msprop:Generator_UserColumnName="nroItem" msprop:Generator_ColumnVarNameInTable="columnnroItem" msprop:Generator_ColumnPropNameInRow="nroItem" msprop:Generator_ColumnPropNameInTable="nroItemColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Codigo" msprop:Generator_UserColumnName="Codigo" msprop:Generator_ColumnVarNameInTable="columnCodigo" msprop:Generator_ColumnPropNameInRow="Codigo" msprop:Generator_ColumnPropNameInTable="CodigoColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="Descripcion" msprop:Generator_UserColumnName="Descripcion" msprop:Generator_ColumnVarNameInTable="columnDescripcion" msprop:Generator_ColumnPropNameInRow="Descripcion" msprop:Generator_ColumnPropNameInTable="DescripcionColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PrecioUnitario" msprop:Generator_UserColumnName="PrecioUnitario" msprop:Generator_ColumnVarNameInTable="columnPrecioUnitario" msprop:Generator_ColumnPropNameInRow="PrecioUnitario" msprop:Generator_ColumnPropNameInTable="PrecioUnitarioColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PorcentajeIVA" msprop:Generator_UserColumnName="PorcentajeIVA" msprop:Generator_ColumnVarNameInTable="columnPorcentajeIVA" msprop:Generator_ColumnPropNameInRow="PorcentajeIVA" msprop:Generator_ColumnPropNameInTable="PorcentajeIVAColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="SubTotal" msprop:Generator_UserColumnName="SubTotal" msprop:Generator_ColumnVarNameInTable="columnSubTotal" msprop:Generator_ColumnPropNameInRow="SubTotal" msprop:Generator_ColumnPropNameInTable="SubTotalColumn" type="xs:string" minOccurs="0" />
+              <xs:element name="PorcentajeDtoItem" msprop:Generator_UserColumnName="PorcentajeDtoItem" msprop:Generator_ColumnVarNameInTable="columnPorcentajeDtoItem" msprop:Generator_ColumnPropNameInRow="PorcentajeDtoItem" msprop:Generator_ColumnPropNameInTable="PorcentajeDtoItemColumn" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+  <xs:annotation>
+    <xs:appinfo>
+      <msdata:Relationship name="ComprobanteVenta_DetalleComprobante" msdata:parent="ComprobanteVenta" msdata:child="DetalleComprobante" msdata:parentkey="idComp" msdata:childkey="idComp" msprop:Generator_UserRelationName="ComprobanteVenta_DetalleComprobante" msprop:Generator_RelationVarName="relationComprobanteVenta_DetalleComprobante" msprop:Generator_UserChildTable="DetalleComprobante" msprop:Generator_UserParentTable="ComprobanteVenta" msprop:Generator_ParentPropName="ComprobanteVentaRow" msprop:Generator_ChildPropName="GetDetalleComprobanteRows" />
+    </xs:appinfo>
+  </xs:annotation>
+</xs:schema>
